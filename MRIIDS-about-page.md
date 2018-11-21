@@ -25,7 +25,7 @@ www.promedmail.org www.isid.org
 
 **Imperial College London**
 
-**HealthMap **
+**HealthMap**
 
 Since 2006, the HealthMap team, as part of Boston Children’s Hospital’s Computational Epidemiology Lab, has been an established global leader in utilizing online informal sources for disease outbreak monitoring and real-time surveillance of emerging public health threats.
 
