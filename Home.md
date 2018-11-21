@@ -9,8 +9,6 @@ User friendly tool mapping the Risks of Outbreak Events Spreading (see
 [COMBATING ZIKA AND FUTURE THREATS GRAND CHALLENGE](https://www.zikagrandchallenge.net/project/mapping-the-risk-of-international-infectious-disease-spread.html)
 
 
-https://github.com/annecori/mRIIDSprocessData
-
 ## MRIIDS product vision
 [Mapping the Risk of International Infectious Disease Spread](https://drive.google.com/file/d/0B5CAbAqCEH-VZXJwSXJqYlZDdWM/view?usp=sharing)
 
@@ -62,6 +60,9 @@ Healthcare capacity of a region from https://healthsites.io/
 
 
 # Simple model to predict the spread of infectious disease threats
+
+https://github.com/annecori/mRIIDSprocessData
+
 [Simple model](https://drive.google.com/file/d/0B5CAbAqCEH-VN2xpR1ZBQ1hUbGc/view?usp=sharing) to predict the spread of infectious disease threats and start the validation process using historical data.
 
 MRIIDS is dedicated to the design and development of an open source digital ‘risk tool’ that visually communicates the occurrence of new infectious disease outbreaks and forecasts the probability of that outbreak spreading across a region. The tool’s algorithm will be based on several data sets, to include epidemiological data (number of initial cases, transmissibility of the pathogen, shifting population metrics, etc.) as well as other data such as domestic/international travel, weather patterns, and health clinic location and capacity. The tool will focus on Ebola and Marburg viruses initially, although it is intended to scale to other diseases in future.
