@@ -2,8 +2,10 @@
 
 ![group-logos1](https://user-images.githubusercontent.com/38838/39051993-b7a006aa-44aa-11e8-85ab-3d1df0c7cbf5.png)
 
-User friendly tool mapping the Risks of Outbreak Events Spreading (see 
-[Presentation](https://docs.google.com/presentation/d/1fkBjSJ1YRvhNXG7L6IAiCbMXtglfL79XnFmzzNd6fKw/edit?usp=sharing))
+[MRIIDS presentation]((https://docs.google.com/presentation/d/1boulbDanipRVwwzGPDubFcW3zJo0xwtE3AsJ5qHW-mI/edit?usp=sharing) - International Meeting on Emerging Diseases and Surveillance (IMED 2018)
+November 10, 2018
+Vienna, Austria
+
 
 ## USAID’s Bureau for Global Health 
 [COMBATING ZIKA AND FUTURE THREATS GRAND CHALLENGE](https://www.zikagrandchallenge.net/project/mapping-the-risk-of-international-infectious-disease-spread.html)
