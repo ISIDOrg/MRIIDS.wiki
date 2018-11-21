@@ -2,7 +2,7 @@
 
 ![group-logos1](https://user-images.githubusercontent.com/38838/39051993-b7a006aa-44aa-11e8-85ab-3d1df0c7cbf5.png)
 
-[MRIIDS presentation]((https://docs.google.com/presentation/d/1boulbDanipRVwwzGPDubFcW3zJo0xwtE3AsJ5qHW-mI/edit?usp=sharing) - International Meeting on Emerging Diseases and Surveillance (IMED 2018)
+[MRIIDS presentation](https://docs.google.com/presentation/d/1boulbDanipRVwwzGPDubFcW3zJo0xwtE3AsJ5qHW-mI/edit?usp=sharing) - International Meeting on Emerging Diseases and Surveillance (IMED 2018)
 November 10, 2018
 Vienna, Austria
 
