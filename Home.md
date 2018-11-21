@@ -17,7 +17,7 @@ https://github.com/annecori/mRIIDSprocessData
 
 ## Minimal Viable Product
 
-[MVP](https://mriids.herokuapp.com/)
+[MVP](http://www.mriids.org/)
 
 ![screenshot800](https://user-images.githubusercontent.com/38838/37397553-3768f1c2-277c-11e8-9aa9-27c17583269b.png)
 
