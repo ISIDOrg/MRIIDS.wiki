@@ -29,6 +29,8 @@ www.promedmail.org www.isid.org
 
 ## Imperial College London
 
+The [Department of Infectious Disease Epidemiology](https://www.imperial.ac.uk/school-public-health/infectious-disease-epidemiology/) (DIDE) at Imperial College London has over a decade’s experience in statistical analysis of epidemic data. One of our core missions is to work in close collaboration with policy makers to analyse outbreak data and assist outbreak response. We have been actively engaged in the response to outbreaks of SARS, influenza pandemic, MERS, Zika, yellow fever as well as Ebola. We draw on these experiences to develop tools to improve situational awareness and assist policy making during outbreaks. One of the axis of research we are currently focusing on is improved automated forecast of incidence in real-time during outbreaks. 
+
 ## HealthMap
 
 Since 2006, the HealthMap team, as part of Boston Children’s Hospital’s Computational Epidemiology Lab, has been an established global leader in utilizing online informal sources for disease outbreak monitoring and real-time surveillance of emerging public health threats.
