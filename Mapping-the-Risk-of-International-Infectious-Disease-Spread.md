@@ -45,7 +45,7 @@ With over ten years of experience in innovative infectious disease surveillance 
 
 Saving health facility data to OpenStreetMap improves interoperability and harnesses the contributions of citizens, academic institutions, businesses and organisations who use the data in their daily operations. In addition to cost savings, improved health facility data supports epidemic preparedness, immunization programs, disaster response, Maternity care and Health capacity planning.
 
-Please [get in touch](https://healthsites.io/contact/) if you would like to share baseline health data.
+Please [get in touch](https://healthsites.io/contact/) if you would like to share [baseline health data](https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project).
 
 
 
