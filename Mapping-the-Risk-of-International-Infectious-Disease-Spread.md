@@ -41,9 +41,11 @@ With over ten years of experience in innovative infectious disease surveillance 
 
 ## The Global Healthsites Mapping Project
 
-[Healthsites](https://healthsites.io/) is building a global commons of health facility data by making OpenStreetMap useful to the medical community and humanitarian sector. Through the [Digital Square Global Goods program](https://open-proposals.ucsf.edu/digital-square/notice-b/proposal/14307) we are inviting organisations to share health facility data and collaborate to establish an accessible global baseline of health facility data.
+[Healthsites](https://healthsites.io/) is building a global commons of health facility data by making OpenStreetMap useful to the medical community and humanitarian sector. 
 
-Please [get in touch](https://healthsites.io/contact/) if you would like to find out more.
+Saving health facility data to OpenStreetMap improves interoperability and harnesses the contributions of citizens, academic institutions, businesses and organisations who use the data in their daily operations. In addition to cost savings, improved health facility data supports epidemic preparedness, immunization programs, disaster response, Maternity care and Health capacity planning.
+
+Please [get in touch](https://healthsites.io/contact/) if you would like to share baseline health data.
 
 
 
