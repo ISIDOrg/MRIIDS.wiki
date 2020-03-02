@@ -41,7 +41,7 @@ With over ten years of experience in innovative infectious disease surveillance 
 
 ## The Global Healthsites Mapping Project
 
-[Healthsites](https://healthsites.io/) is building a global commons of health facility data by making OpenStreetMap useful to the medical community and humanitarian sector. 
+[Healthsites.io](https://healthsites.io/) is building a global commons of health facility data by making OpenStreetMap useful to the medical community and humanitarian sector. 
 
 Saving health facility data to OpenStreetMap improves interoperability and harnesses the contributions of citizens, academic institutions, businesses and organisations who use the data in their daily operations. In addition to cost savings, improved health facility data supports epidemic preparedness, immunization programs, disaster response, Maternity care and Health capacity planning.
 
